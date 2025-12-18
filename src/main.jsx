@@ -4,6 +4,11 @@ import { MantineProvider } from '@mantine/core'
 import '@mantine/core/styles.css'
 import App from './App.jsx'
 import './index.css'
+import './themes.css'
+import { initializeTheme } from './themeToggle'
+
+
+initializeTheme()
 
 
 createRoot(document.getElementById('root')).render(

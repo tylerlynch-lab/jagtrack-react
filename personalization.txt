@@ -1,0 +1,30 @@
+Student: Tyler Lynch
+Date: 12/16/2025
+
+My Classes:
+US History
+Earth Science
+Javascript programming
+Teen Choices
+
+Classes Page Design:
+I went for a classic black and white color scheme at first just to get a hang of things. After that I branched out and customized it to be teal and red. The most challenging part about making the tabs was getting all the css stuff to work right.
+
+Calendar Setup:
+I created a new calendar.
+I added 1 iCal feed
+I added one combined
+
+Reflection: This calendar will help me stay organized by showing me what assignments I will have coming up. The challenges I face getting it set up was a link issue where the calendar wasn't appearing. I did not customize the calendar view.
+
+Color Scheme Design:
+The colors I chose for light mode were a red background and light blue lettering just because I felt like it. For dark mode, I sitched the color scheme around, also just because. The colors reflect my personality because I do random things for no actual reason.
+
+Theme Preferences:
+Personally, I prefer either, though light mode is easier to read the text. Dark mode is useful for when you're in the dark.
+
+Javascript Understanding:
+The toggleTheme function gives a way to call the function to toggle the theme.
+localStorage is storing data locally, this is useful because it makes the storage easily accessible since it's stored locally.
+The theme preference persists when I reload the page because the page reloads the code, but the code still remembers your decision and keeps the theme preference.
+
